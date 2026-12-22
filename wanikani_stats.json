@@ -1,0 +1,4250 @@
+{
+    "2023-10-01": {
+        "level": 10,
+        "apprentice": 133,
+        "guru": 500,
+        "master": 491,
+        "enlightened": 326,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-04": {
+        "level": 10,
+        "apprentice": 136,
+        "guru": 578,
+        "master": 442,
+        "enlightened": 378,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-06": {
+        "level": 10,
+        "apprentice": 136,
+        "guru": 546,
+        "master": 494,
+        "enlightened": 387,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-07": {
+        "level": 10,
+        "apprentice": 123,
+        "guru": 563,
+        "master": 476,
+        "enlightened": 403,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-08": {
+        "level": 11,
+        "apprentice": 103,
+        "guru": 574,
+        "master": 478,
+        "enlightened": 445,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-09": {
+        "level": 11,
+        "apprentice": 118,
+        "guru": 558,
+        "master": 499,
+        "enlightened": 445,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-10": {
+        "level": 11,
+        "apprentice": 117,
+        "guru": 567,
+        "master": 492,
+        "enlightened": 464,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-11": {
+        "level": 11,
+        "apprentice": 134,
+        "guru": 565,
+        "master": 495,
+        "enlightened": 466,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-12": {
+        "level": 11,
+        "apprentice": 142,
+        "guru": 578,
+        "master": 504,
+        "enlightened": 466,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-13": {
+        "level": 11,
+        "apprentice": 131,
+        "guru": 596,
+        "master": 480,
+        "enlightened": 503,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-14": {
+        "level": 11,
+        "apprentice": 145,
+        "guru": 592,
+        "master": 486,
+        "enlightened": 507,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-15": {
+        "level": 11,
+        "apprentice": 146,
+        "guru": 593,
+        "master": 494,
+        "enlightened": 517,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-16": {
+        "level": 11,
+        "apprentice": 125,
+        "guru": 610,
+        "master": 511,
+        "enlightened": 522,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-17": {
+        "level": 12,
+        "apprentice": 141,
+        "guru": 591,
+        "master": 538,
+        "enlightened": 528,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-18": {
+        "level": 12,
+        "apprentice": 133,
+        "guru": 593,
+        "master": 551,
+        "enlightened": 541,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-19": {
+        "level": 12,
+        "apprentice": 123,
+        "guru": 618,
+        "master": 534,
+        "enlightened": 568,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-20": {
+        "level": 12,
+        "apprentice": 120,
+        "guru": 594,
+        "master": 581,
+        "enlightened": 568,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-21": {
+        "level": 12,
+        "apprentice": 132,
+        "guru": 596,
+        "master": 568,
+        "enlightened": 592,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-22": {
+        "level": 12,
+        "apprentice": 119,
+        "guru": 616,
+        "master": 583,
+        "enlightened": 595,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-23": {
+        "level": 12,
+        "apprentice": 120,
+        "guru": 625,
+        "master": 588,
+        "enlightened": 600,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-24": {
+        "level": 12,
+        "apprentice": 128,
+        "guru": 599,
+        "master": 589,
+        "enlightened": 637,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-25": {
+        "level": 13,
+        "apprentice": 134,
+        "guru": 599,
+        "master": 585,
+        "enlightened": 660,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-26": {
+        "level": 13,
+        "apprentice": 131,
+        "guru": 608,
+        "master": 587,
+        "enlightened": 677,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-27": {
+        "level": 13,
+        "apprentice": 128,
+        "guru": 620,
+        "master": 569,
+        "enlightened": 711,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-28": {
+        "level": 13,
+        "apprentice": 141,
+        "guru": 606,
+        "master": 582,
+        "enlightened": 724,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-29": {
+        "level": 13,
+        "apprentice": 134,
+        "guru": 598,
+        "master": 615,
+        "enlightened": 731,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-30": {
+        "level": 13,
+        "apprentice": 134,
+        "guru": 609,
+        "master": 616,
+        "enlightened": 734,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-10-31": {
+        "level": 13,
+        "apprentice": 126,
+        "guru": 622,
+        "master": 602,
+        "enlightened": 763,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-01": {
+        "level": 13,
+        "apprentice": 119,
+        "guru": 637,
+        "master": 608,
+        "enlightened": 764,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-02": {
+        "level": 13,
+        "apprentice": 128,
+        "guru": 628,
+        "master": 627,
+        "enlightened": 770,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-03": {
+        "level": 13,
+        "apprentice": 150,
+        "guru": 609,
+        "master": 649,
+        "enlightened": 770,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-04": {
+        "level": 14,
+        "apprentice": 164,
+        "guru": 594,
+        "master": 624,
+        "enlightened": 811,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-05": {
+        "level": 14,
+        "apprentice": 147,
+        "guru": 626,
+        "master": 617,
+        "enlightened": 823,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-06": {
+        "level": 14,
+        "apprentice": 140,
+        "guru": 619,
+        "master": 638,
+        "enlightened": 836,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-07": {
+        "level": 14,
+        "apprentice": 133,
+        "guru": 635,
+        "master": 621,
+        "enlightened": 864,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-08": {
+        "level": 14,
+        "apprentice": 144,
+        "guru": 620,
+        "master": 627,
+        "enlightened": 882,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-09": {
+        "level": 14,
+        "apprentice": 145,
+        "guru": 614,
+        "master": 639,
+        "enlightened": 895,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-10": {
+        "level": 14,
+        "apprentice": 119,
+        "guru": 618,
+        "master": 660,
+        "enlightened": 901,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-11": {
+        "level": 14,
+        "apprentice": 131,
+        "guru": 618,
+        "master": 661,
+        "enlightened": 908,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-12": {
+        "level": 15,
+        "apprentice": 129,
+        "guru": 618,
+        "master": 670,
+        "enlightened": 926,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-13": {
+        "level": 15,
+        "apprentice": 141,
+        "guru": 620,
+        "master": 672,
+        "enlightened": 935,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-14": {
+        "level": 15,
+        "apprentice": 147,
+        "guru": 617,
+        "master": 673,
+        "enlightened": 951,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-15": {
+        "level": 15,
+        "apprentice": 141,
+        "guru": 618,
+        "master": 671,
+        "enlightened": 973,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-16": {
+        "level": 15,
+        "apprentice": 124,
+        "guru": 631,
+        "master": 660,
+        "enlightened": 1003,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-17": {
+        "level": 15,
+        "apprentice": 108,
+        "guru": 663,
+        "master": 643,
+        "enlightened": 1024,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-18": {
+        "level": 15,
+        "apprentice": 132,
+        "guru": 643,
+        "master": 656,
+        "enlightened": 1027,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-19": {
+        "level": 15,
+        "apprentice": 128,
+        "guru": 625,
+        "master": 651,
+        "enlightened": 1074,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-20": {
+        "level": 15,
+        "apprentice": 135,
+        "guru": 610,
+        "master": 655,
+        "enlightened": 1083,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-21": {
+        "level": 16,
+        "apprentice": 117,
+        "guru": 625,
+        "master": 657,
+        "enlightened": 1094,
+        "burned": 78,
+        "year": 2023
+    },
+    "2023-11-22": {
+        "level": 16,
+        "apprentice": 112,
+        "guru": 627,
+        "master": 663,
+        "enlightened": 1098,
+        "burned": 81,
+        "year": 2023
+    },
+    "2023-11-23": {
+        "level": 16,
+        "apprentice": 112,
+        "guru": 627,
+        "master": 658,
+        "enlightened": 1103,
+        "burned": 81,
+        "year": 2023
+    },
+    "2023-11-24": {
+        "level": 16,
+        "apprentice": 113,
+        "guru": 639,
+        "master": 612,
+        "enlightened": 1156,
+        "burned": 81,
+        "year": 2023
+    },
+    "2023-11-25": {
+        "level": 16,
+        "apprentice": 139,
+        "guru": 611,
+        "master": 623,
+        "enlightened": 1167,
+        "burned": 81,
+        "year": 2023
+    },
+    "2023-11-26": {
+        "level": 16,
+        "apprentice": 150,
+        "guru": 589,
+        "master": 642,
+        "enlightened": 1175,
+        "burned": 85,
+        "year": 2023
+    },
+    "2023-11-27": {
+        "level": 16,
+        "apprentice": 151,
+        "guru": 571,
+        "master": 642,
+        "enlightened": 1197,
+        "burned": 85,
+        "year": 2023
+    },
+    "2023-11-28": {
+        "level": 16,
+        "apprentice": 114,
+        "guru": 618,
+        "master": 617,
+        "enlightened": 1219,
+        "burned": 93,
+        "year": 2023
+    },
+    "2023-11-29": {
+        "level": 16,
+        "apprentice": 128,
+        "guru": 597,
+        "master": 645,
+        "enlightened": 1189,
+        "burned": 127,
+        "year": 2023
+    },
+    "2023-11-30": {
+        "level": 16,
+        "apprentice": 145,
+        "guru": 585,
+        "master": 650,
+        "enlightened": 1152,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-01": {
+        "level": 16,
+        "apprentice": 136,
+        "guru": 582,
+        "master": 668,
+        "enlightened": 1156,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-02": {
+        "level": 17,
+        "apprentice": 126,
+        "guru": 609,
+        "master": 652,
+        "enlightened": 1175,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-03": {
+        "level": 17,
+        "apprentice": 125,
+        "guru": 605,
+        "master": 656,
+        "enlightened": 1181,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-04": {
+        "level": 17,
+        "apprentice": 117,
+        "guru": 611,
+        "master": 658,
+        "enlightened": 1206,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-05": {
+        "level": 17,
+        "apprentice": 123,
+        "guru": 608,
+        "master": 655,
+        "enlightened": 1216,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-06": {
+        "level": 17,
+        "apprentice": 146,
+        "guru": 572,
+        "master": 650,
+        "enlightened": 1249,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-07": {
+        "level": 17,
+        "apprentice": 148,
+        "guru": 582,
+        "master": 638,
+        "enlightened": 1264,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-08": {
+        "level": 17,
+        "apprentice": 142,
+        "guru": 583,
+        "master": 644,
+        "enlightened": 1268,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-09": {
+        "level": 17,
+        "apprentice": 132,
+        "guru": 586,
+        "master": 636,
+        "enlightened": 1303,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-10": {
+        "level": 17,
+        "apprentice": 147,
+        "guru": 553,
+        "master": 641,
+        "enlightened": 1326,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-11": {
+        "level": 17,
+        "apprentice": 154,
+        "guru": 557,
+        "master": 638,
+        "enlightened": 1333,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-12": {
+        "level": 17,
+        "apprentice": 146,
+        "guru": 564,
+        "master": 636,
+        "enlightened": 1336,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-13": {
+        "level": 17,
+        "apprentice": 155,
+        "guru": 558,
+        "master": 635,
+        "enlightened": 1344,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-14": {
+        "level": 17,
+        "apprentice": 116,
+        "guru": 557,
+        "master": 657,
+        "enlightened": 1372,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-15": {
+        "level": 18,
+        "apprentice": 129,
+        "guru": 533,
+        "master": 669,
+        "enlightened": 1391,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-16": {
+        "level": 18,
+        "apprentice": 128,
+        "guru": 539,
+        "master": 668,
+        "enlightened": 1392,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-17": {
+        "level": 18,
+        "apprentice": 128,
+        "guru": 560,
+        "master": 631,
+        "enlightened": 1433,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-18": {
+        "level": 18,
+        "apprentice": 157,
+        "guru": 548,
+        "master": 630,
+        "enlightened": 1437,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-19": {
+        "level": 18,
+        "apprentice": 161,
+        "guru": 537,
+        "master": 633,
+        "enlightened": 1441,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-20": {
+        "level": 18,
+        "apprentice": 163,
+        "guru": 532,
+        "master": 623,
+        "enlightened": 1464,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-21": {
+        "level": 18,
+        "apprentice": 176,
+        "guru": 493,
+        "master": 613,
+        "enlightened": 1505,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-22": {
+        "level": 18,
+        "apprentice": 172,
+        "guru": 495,
+        "master": 611,
+        "enlightened": 1509,
+        "burned": 174,
+        "year": 2023
+    },
+    "2023-12-23": {
+        "level": 18,
+        "apprentice": 150,
+        "guru": 536,
+        "master": 602,
+        "enlightened": 1517,
+        "burned": 176,
+        "year": 2023
+    },
+    "2023-12-24": {
+        "level": 18,
+        "apprentice": 147,
+        "guru": 527,
+        "master": 606,
+        "enlightened": 1525,
+        "burned": 176,
+        "year": 2023
+    },
+    "2023-12-25": {
+        "level": 18,
+        "apprentice": 147,
+        "guru": 527,
+        "master": 606,
+        "enlightened": 1525,
+        "burned": 176,
+        "year": 2023
+    },
+    "2023-12-26": {
+        "level": 18,
+        "apprentice": 136,
+        "guru": 512,
+        "master": 598,
+        "enlightened": 1584,
+        "burned": 176,
+        "year": 2023
+    },
+    "2023-12-27": {
+        "level": 18,
+        "apprentice": 158,
+        "guru": 515,
+        "master": 571,
+        "enlightened": 1606,
+        "burned": 176,
+        "year": 2023
+    },
+    "2023-12-28": {
+        "level": 18,
+        "apprentice": 153,
+        "guru": 513,
+        "master": 581,
+        "enlightened": 1608,
+        "burned": 176,
+        "year": 2023
+    },
+    "2023-12-29": {
+        "level": 18,
+        "apprentice": 137,
+        "guru": 535,
+        "master": 565,
+        "enlightened": 1629,
+        "burned": 190,
+        "year": 2023
+    },
+    "2023-12-30": {
+        "level": 19,
+        "apprentice": 127,
+        "guru": 560,
+        "master": 543,
+        "enlightened": 1634,
+        "burned": 202,
+        "year": 2023
+    },
+    "2023-12-31": {
+        "level": 19,
+        "apprentice": 127,
+        "guru": 560,
+        "master": 543,
+        "enlightened": 1634,
+        "burned": 202,
+        "year": 2023
+    },
+    "2024-01-01": {
+        "level": 19,
+        "apprentice": 124,
+        "guru": 559,
+        "master": 545,
+        "enlightened": 1636,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-02": {
+        "level": 19,
+        "apprentice": 128,
+        "guru": 552,
+        "master": 551,
+        "enlightened": 1643,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-03": {
+        "level": 19,
+        "apprentice": 148,
+        "guru": 528,
+        "master": 528,
+        "enlightened": 1690,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-04": {
+        "level": 19,
+        "apprentice": 157,
+        "guru": 513,
+        "master": 536,
+        "enlightened": 1693,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-05": {
+        "level": 19,
+        "apprentice": 163,
+        "guru": 477,
+        "master": 571,
+        "enlightened": 1698,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-06": {
+        "level": 19,
+        "apprentice": 163,
+        "guru": 477,
+        "master": 571,
+        "enlightened": 1698,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-07": {
+        "level": 19,
+        "apprentice": 144,
+        "guru": 501,
+        "master": 562,
+        "enlightened": 1712,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-08": {
+        "level": 19,
+        "apprentice": 156,
+        "guru": 511,
+        "master": 540,
+        "enlightened": 1727,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-09": {
+        "level": 19,
+        "apprentice": 157,
+        "guru": 507,
+        "master": 508,
+        "enlightened": 1777,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-10": {
+        "level": 19,
+        "apprentice": 156,
+        "guru": 502,
+        "master": 506,
+        "enlightened": 1790,
+        "burned": 202,
+        "year": 2024
+    },
+    "2024-01-11": {
+        "level": 19,
+        "apprentice": 139,
+        "guru": 517,
+        "master": 523,
+        "enlightened": 1786,
+        "burned": 206,
+        "year": 2024
+    },
+    "2024-01-12": {
+        "level": 19,
+        "apprentice": 118,
+        "guru": 524,
+        "master": 519,
+        "enlightened": 1795,
+        "burned": 215,
+        "year": 2024
+    },
+    "2024-01-13": {
+        "level": 19,
+        "apprentice": 133,
+        "guru": 523,
+        "master": 518,
+        "enlightened": 1797,
+        "burned": 215,
+        "year": 2024
+    },
+    "2024-01-14": {
+        "level": 19,
+        "apprentice": 130,
+        "guru": 540,
+        "master": 482,
+        "enlightened": 1836,
+        "burned": 223,
+        "year": 2024
+    },
+    "2024-01-15": {
+        "level": 19,
+        "apprentice": 142,
+        "guru": 536,
+        "master": 477,
+        "enlightened": 1838,
+        "burned": 223,
+        "year": 2024
+    },
+    "2024-01-16": {
+        "level": 19,
+        "apprentice": 133,
+        "guru": 542,
+        "master": 486,
+        "enlightened": 1841,
+        "burned": 224,
+        "year": 2024
+    },
+    "2024-01-17": {
+        "level": 19,
+        "apprentice": 138,
+        "guru": 522,
+        "master": 498,
+        "enlightened": 1844,
+        "burned": 224,
+        "year": 2024
+    },
+    "2024-01-18": {
+        "level": 20,
+        "apprentice": 127,
+        "guru": 532,
+        "master": 516,
+        "enlightened": 1850,
+        "burned": 226,
+        "year": 2024
+    },
+    "2024-01-19": {
+        "level": 20,
+        "apprentice": 122,
+        "guru": 537,
+        "master": 516,
+        "enlightened": 1850,
+        "burned": 226,
+        "year": 2024
+    },
+    "2024-01-20": {
+        "level": 20,
+        "apprentice": 126,
+        "guru": 529,
+        "master": 518,
+        "enlightened": 1849,
+        "burned": 229,
+        "year": 2024
+    },
+    "2024-01-21": {
+        "level": 20,
+        "apprentice": 128,
+        "guru": 544,
+        "master": 482,
+        "enlightened": 1867,
+        "burned": 260,
+        "year": 2024
+    },
+    "2024-01-22": {
+        "level": 20,
+        "apprentice": 128,
+        "guru": 544,
+        "master": 482,
+        "enlightened": 1866,
+        "burned": 261,
+        "year": 2024
+    },
+    "2024-01-23": {
+        "level": 20,
+        "apprentice": 130,
+        "guru": 531,
+        "master": 494,
+        "enlightened": 1852,
+        "burned": 274,
+        "year": 2024
+    },
+    "2024-01-24": {
+        "level": 20,
+        "apprentice": 133,
+        "guru": 522,
+        "master": 500,
+        "enlightened": 1848,
+        "burned": 278,
+        "year": 2024
+    },
+    "2024-01-25": {
+        "level": 20,
+        "apprentice": 134,
+        "guru": 520,
+        "master": 499,
+        "enlightened": 1849,
+        "burned": 279,
+        "year": 2024
+    },
+    "2024-06-17": {
+        "level": 20,
+        "apprentice": 310,
+        "guru": 605,
+        "master": 577,
+        "enlightened": 770,
+        "burned": 1024,
+        "year": 2024
+    },
+    "2024-06-20": {
+        "level": 20,
+        "apprentice": 282,
+        "guru": 606,
+        "master": 611,
+        "enlightened": 743,
+        "burned": 1044,
+        "year": 2024
+    },
+    "2024-06-21": {
+        "level": 20,
+        "apprentice": 262,
+        "guru": 646,
+        "master": 611,
+        "enlightened": 699,
+        "burned": 1068,
+        "year": 2024
+    },
+    "2024-06-22": {
+        "level": 20,
+        "apprentice": 255,
+        "guru": 679,
+        "master": 607,
+        "enlightened": 630,
+        "burned": 1115,
+        "year": 2024
+    },
+    "2024-06-24": {
+        "level": 20,
+        "apprentice": 242,
+        "guru": 734,
+        "master": 593,
+        "enlightened": 554,
+        "burned": 1163,
+        "year": 2024
+    },
+    "2024-06-25": {
+        "level": 20,
+        "apprentice": 243,
+        "guru": 740,
+        "master": 596,
+        "enlightened": 530,
+        "burned": 1177,
+        "year": 2024
+    },
+    "2024-06-26": {
+        "level": 20,
+        "apprentice": 236,
+        "guru": 767,
+        "master": 592,
+        "enlightened": 507,
+        "burned": 1184,
+        "year": 2024
+    },
+    "2024-06-30": {
+        "level": 20,
+        "apprentice": 238,
+        "guru": 799,
+        "master": 568,
+        "enlightened": 451,
+        "burned": 1230,
+        "year": 2024
+    },
+    "2024-07-01": {
+        "level": 20,
+        "apprentice": 262,
+        "guru": 790,
+        "master": 564,
+        "enlightened": 410,
+        "burned": 1260,
+        "year": 2024
+    },
+    "2024-07-04": {
+        "level": 20,
+        "apprentice": 246,
+        "guru": 795,
+        "master": 572,
+        "enlightened": 358,
+        "burned": 1315,
+        "year": 2024
+    },
+    "2024-07-05": {
+        "level": 20,
+        "apprentice": 249,
+        "guru": 808,
+        "master": 588,
+        "enlightened": 308,
+        "burned": 1333,
+        "year": 2024
+    },
+    "2024-07-07": {
+        "level": 20,
+        "apprentice": 239,
+        "guru": 822,
+        "master": 604,
+        "enlightened": 252,
+        "burned": 1369,
+        "year": 2024
+    },
+    "2024-07-08": {
+        "level": 20,
+        "apprentice": 269,
+        "guru": 783,
+        "master": 620,
+        "enlightened": 198,
+        "burned": 1416,
+        "year": 2024
+    },
+    "2024-07-14": {
+        "level": 20,
+        "apprentice": 256,
+        "guru": 723,
+        "master": 668,
+        "enlightened": 217,
+        "burned": 1422,
+        "year": 2024
+    },
+    "2024-07-15": {
+        "level": 20,
+        "apprentice": 303,
+        "guru": 662,
+        "master": 624,
+        "enlightened": 268,
+        "burned": 1429,
+        "year": 2024
+    },
+    "2024-07-16": {
+        "level": 20,
+        "apprentice": 273,
+        "guru": 692,
+        "master": 624,
+        "enlightened": 268,
+        "burned": 1429,
+        "year": 2024
+    },
+    "2024-07-23": {
+        "level": 20,
+        "apprentice": 280,
+        "guru": 691,
+        "master": 519,
+        "enlightened": 367,
+        "burned": 1429,
+        "year": 2024
+    },
+    "2024-08-04": {
+        "level": 20,
+        "apprentice": 321,
+        "guru": 490,
+        "master": 565,
+        "enlightened": 479,
+        "burned": 1431,
+        "year": 2024
+    },
+    "2024-08-05": {
+        "level": 20,
+        "apprentice": 363,
+        "guru": 407,
+        "master": 605,
+        "enlightened": 478,
+        "burned": 1433,
+        "year": 2024
+    },
+    "2024-08-06": {
+        "level": 20,
+        "apprentice": 357,
+        "guru": 431,
+        "master": 508,
+        "enlightened": 552,
+        "burned": 1438,
+        "year": 2024
+    },
+    "2024-08-07": {
+        "level": 20,
+        "apprentice": 328,
+        "guru": 465,
+        "master": 466,
+        "enlightened": 587,
+        "burned": 1440,
+        "year": 2024
+    },
+    "2024-08-08": {
+        "level": 20,
+        "apprentice": 263,
+        "guru": 528,
+        "master": 465,
+        "enlightened": 590,
+        "burned": 1440,
+        "year": 2024
+    },
+    "2024-08-09": {
+        "level": 20,
+        "apprentice": 322,
+        "guru": 463,
+        "master": 457,
+        "enlightened": 600,
+        "burned": 1444,
+        "year": 2024
+    },
+    "2024-08-10": {
+        "level": 20,
+        "apprentice": 269,
+        "guru": 516,
+        "master": 448,
+        "enlightened": 609,
+        "burned": 1444,
+        "year": 2024
+    },
+    "2024-08-11": {
+        "level": 20,
+        "apprentice": 200,
+        "guru": 584,
+        "master": 449,
+        "enlightened": 609,
+        "burned": 1444,
+        "year": 2024
+    },
+    "2024-08-12": {
+        "level": 20,
+        "apprentice": 202,
+        "guru": 593,
+        "master": 447,
+        "enlightened": 614,
+        "burned": 1444,
+        "year": 2024
+    },
+    "2024-08-14": {
+        "level": 20,
+        "apprentice": 177,
+        "guru": 647,
+        "master": 363,
+        "enlightened": 688,
+        "burned": 1445,
+        "year": 2024
+    },
+    "2024-08-16": {
+        "level": 20,
+        "apprentice": 148,
+        "guru": 694,
+        "master": 307,
+        "enlightened": 735,
+        "burned": 1446,
+        "year": 2024
+    },
+    "2024-08-17": {
+        "level": 20,
+        "apprentice": 150,
+        "guru": 705,
+        "master": 314,
+        "enlightened": 735,
+        "burned": 1446,
+        "year": 2024
+    },
+    "2024-08-18": {
+        "level": 20,
+        "apprentice": 147,
+        "guru": 674,
+        "master": 358,
+        "enlightened": 735,
+        "burned": 1446,
+        "year": 2024
+    },
+    "2024-08-19": {
+        "level": 20,
+        "apprentice": 125,
+        "guru": 675,
+        "master": 389,
+        "enlightened": 735,
+        "burned": 1446,
+        "year": 2024
+    },
+    "2024-08-20": {
+        "level": 20,
+        "apprentice": 120,
+        "guru": 684,
+        "master": 405,
+        "enlightened": 735,
+        "burned": 1446,
+        "year": 2024
+    },
+    "2024-08-21": {
+        "level": 21,
+        "apprentice": 126,
+        "guru": 692,
+        "master": 403,
+        "enlightened": 740,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-22": {
+        "level": 21,
+        "apprentice": 107,
+        "guru": 711,
+        "master": 403,
+        "enlightened": 740,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-25": {
+        "level": 21,
+        "apprentice": 107,
+        "guru": 712,
+        "master": 402,
+        "enlightened": 750,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-26": {
+        "level": 21,
+        "apprentice": 139,
+        "guru": 653,
+        "master": 438,
+        "enlightened": 761,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-28": {
+        "level": 21,
+        "apprentice": 146,
+        "guru": 612,
+        "master": 488,
+        "enlightened": 775,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-29": {
+        "level": 21,
+        "apprentice": 147,
+        "guru": 616,
+        "master": 484,
+        "enlightened": 784,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-30": {
+        "level": 21,
+        "apprentice": 142,
+        "guru": 573,
+        "master": 532,
+        "enlightened": 784,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-08-31": {
+        "level": 21,
+        "apprentice": 110,
+        "guru": 512,
+        "master": 630,
+        "enlightened": 784,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-09-01": {
+        "level": 21,
+        "apprentice": 120,
+        "guru": 462,
+        "master": 690,
+        "enlightened": 784,
+        "burned": 1447,
+        "year": 2024
+    },
+    "2024-09-02": {
+        "level": 21,
+        "apprentice": 96,
+        "guru": 490,
+        "master": 696,
+        "enlightened": 783,
+        "burned": 1448,
+        "year": 2024
+    },
+    "2024-09-03": {
+        "level": 21,
+        "apprentice": 104,
+        "guru": 506,
+        "master": 616,
+        "enlightened": 849,
+        "burned": 1448,
+        "year": 2024
+    },
+    "2024-09-04": {
+        "level": 21,
+        "apprentice": 96,
+        "guru": 517,
+        "master": 588,
+        "enlightened": 874,
+        "burned": 1448,
+        "year": 2024
+    },
+    "2024-09-05": {
+        "level": 21,
+        "apprentice": 86,
+        "guru": 528,
+        "master": 557,
+        "enlightened": 914,
+        "burned": 1448,
+        "year": 2024
+    },
+    "2024-09-17": {
+        "level": 21,
+        "apprentice": 131,
+        "guru": 363,
+        "master": 636,
+        "enlightened": 965,
+        "burned": 1453,
+        "year": 2024
+    },
+    "2024-09-22": {
+        "level": 21,
+        "apprentice": 113,
+        "guru": 311,
+        "master": 635,
+        "enlightened": 1047,
+        "burned": 1457,
+        "year": 2024
+    },
+    "2024-09-23": {
+        "level": 21,
+        "apprentice": 108,
+        "guru": 325,
+        "master": 635,
+        "enlightened": 1048,
+        "burned": 1457,
+        "year": 2024
+    },
+    "2024-09-24": {
+        "level": 21,
+        "apprentice": 106,
+        "guru": 346,
+        "master": 637,
+        "enlightened": 1045,
+        "burned": 1459,
+        "year": 2024
+    },
+    "2024-09-25": {
+        "level": 21,
+        "apprentice": 104,
+        "guru": 348,
+        "master": 625,
+        "enlightened": 1057,
+        "burned": 1459,
+        "year": 2024
+    },
+    "2025-01-01": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 387,
+        "master": 560,
+        "enlightened": 1047,
+        "burned": 1514,
+        "last_updated": "2025-01-01T23:24:00.918245+00:00"
+    },
+    "2025-01-02": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 386,
+        "master": 560,
+        "enlightened": 1039,
+        "burned": 1523,
+        "last_updated": "2025-01-02T23:24:00.793191+00:00"
+    },
+    "2025-01-03": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 386,
+        "master": 560,
+        "enlightened": 1039,
+        "burned": 1523,
+        "last_updated": "2025-01-03T23:24:02.206816+00:00"
+    },
+    "2025-01-04": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 386,
+        "master": 560,
+        "enlightened": 1039,
+        "burned": 1523,
+        "last_updated": "2025-01-04T23:24:00.690701+00:00"
+    },
+    "2025-01-05": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 386,
+        "master": 560,
+        "enlightened": 1039,
+        "burned": 1523,
+        "last_updated": "2025-01-05T23:24:01.840309+00:00"
+    },
+    "2025-01-06": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 386,
+        "master": 560,
+        "enlightened": 1039,
+        "burned": 1523,
+        "last_updated": "2025-01-06T23:24:02.447509+00:00"
+    },
+    "2025-01-07": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 386,
+        "master": 560,
+        "enlightened": 1039,
+        "burned": 1523,
+        "last_updated": "2025-01-07T23:24:02.041513+00:00"
+    },
+    "2025-01-08": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 389,
+        "master": 560,
+        "enlightened": 1024,
+        "burned": 1535,
+        "last_updated": "2025-01-08T23:24:00.834679+00:00"
+    },
+    "2025-01-09": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 393,
+        "master": 556,
+        "enlightened": 1019,
+        "burned": 1539,
+        "last_updated": "2025-01-09T23:24:00.590003+00:00"
+    },
+    "2025-01-10": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 403,
+        "master": 554,
+        "enlightened": 991,
+        "burned": 1560,
+        "last_updated": "2025-01-10T23:24:00.341476+00:00"
+    },
+    "2025-01-11": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 403,
+        "master": 554,
+        "enlightened": 991,
+        "burned": 1560,
+        "last_updated": "2025-01-11T23:24:02.138696+00:00"
+    },
+    "2025-01-12": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 403,
+        "master": 554,
+        "enlightened": 991,
+        "burned": 1560,
+        "last_updated": "2025-01-12T23:24:00.964580+00:00"
+    },
+    "2025-01-13": {
+        "level": 22,
+        "apprentice": 95,
+        "guru": 406,
+        "master": 557,
+        "enlightened": 964,
+        "burned": 1581,
+        "last_updated": "2025-01-13T23:24:00.705542+00:00"
+    },
+    "2025-01-14": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 398,
+        "master": 564,
+        "enlightened": 964,
+        "burned": 1581,
+        "last_updated": "2025-01-14T23:24:00.791003+00:00"
+    },
+    "2025-01-15": {
+        "level": 22,
+        "apprentice": 97,
+        "guru": 397,
+        "master": 563,
+        "enlightened": 953,
+        "burned": 1593,
+        "last_updated": "2025-01-15T23:24:00.454069+00:00"
+    },
+    "2025-01-16": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 399,
+        "master": 564,
+        "enlightened": 942,
+        "burned": 1602,
+        "last_updated": "2025-01-16T23:24:01.202882+00:00"
+    },
+    "2025-01-17": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 399,
+        "master": 564,
+        "enlightened": 942,
+        "burned": 1602,
+        "last_updated": "2025-01-17T23:24:02.063978+00:00"
+    },
+    "2025-01-18": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 399,
+        "master": 564,
+        "enlightened": 942,
+        "burned": 1602,
+        "last_updated": "2025-01-18T23:24:01.759651+00:00"
+    },
+    "2025-01-19": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-19T23:24:00.591674+00:00"
+    },
+    "2025-01-20": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-20T23:24:02.039364+00:00"
+    },
+    "2025-01-21": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-21T23:24:00.415923+00:00"
+    },
+    "2025-01-22": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-22T23:24:00.590474+00:00"
+    },
+    "2025-01-23": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-23T23:24:00.959870+00:00"
+    },
+    "2025-01-24": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-24T23:24:00.656248+00:00"
+    },
+    "2025-01-25": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-25T23:24:00.660401+00:00"
+    },
+    "2025-01-26": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-26T23:24:00.629921+00:00"
+    },
+    "2025-01-27": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-27T23:24:01.801297+00:00"
+    },
+    "2025-01-28": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-28T23:24:00.686366+00:00"
+    },
+    "2025-01-29": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-29T23:24:00.467023+00:00"
+    },
+    "2025-01-30": {
+        "level": 22,
+        "apprentice": 96,
+        "guru": 411,
+        "master": 559,
+        "enlightened": 914,
+        "burned": 1623,
+        "last_updated": "2025-01-30T23:24:01.627080+00:00"
+    },
+    "2025-01-31": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-01-31T23:24:00.708653+00:00"
+    },
+    "2025-02-01": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-01T23:24:00.689103+00:00"
+    },
+    "2025-02-02": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-02T23:24:01.751376+00:00"
+    },
+    "2025-02-03": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-03T23:24:00.716957+00:00"
+    },
+    "2025-02-04": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-04T23:24:00.610628+00:00"
+    },
+    "2025-02-05": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-05T23:24:00.547159+00:00"
+    },
+    "2025-02-06": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-06T23:24:00.775618+00:00"
+    },
+    "2025-02-07": {
+        "level": 22,
+        "apprentice": 100,
+        "guru": 392,
+        "master": 572,
+        "enlightened": 916,
+        "burned": 1623,
+        "last_updated": "2025-02-07T23:24:01.792174+00:00"
+    },
+    "2025-02-08": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 580,
+        "enlightened": 915,
+        "burned": 1624,
+        "last_updated": "2025-02-08T23:24:00.654506+00:00"
+    },
+    "2025-02-09": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 580,
+        "enlightened": 915,
+        "burned": 1624,
+        "last_updated": "2025-02-09T23:24:00.615655+00:00"
+    },
+    "2025-02-10": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 580,
+        "enlightened": 915,
+        "burned": 1624,
+        "last_updated": "2025-02-10T23:24:00.762882+00:00"
+    },
+    "2025-02-11": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 580,
+        "enlightened": 915,
+        "burned": 1624,
+        "last_updated": "2025-02-11T23:24:00.658614+00:00"
+    },
+    "2025-02-12": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-12T23:24:00.718064+00:00"
+    },
+    "2025-02-13": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-13T23:24:00.500609+00:00"
+    },
+    "2025-02-14": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-14T23:24:00.625868+00:00"
+    },
+    "2025-02-15": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-15T23:24:00.752246+00:00"
+    },
+    "2025-02-16": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-16T23:24:00.579310+00:00"
+    },
+    "2025-02-17": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-17T23:24:00.561805+00:00"
+    },
+    "2025-02-18": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-18T23:24:00.487593+00:00"
+    },
+    "2025-02-19": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-19T23:24:00.797166+00:00"
+    },
+    "2025-02-20": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-20T23:24:00.928702+00:00"
+    },
+    "2025-02-21": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-21T23:24:00.634428+00:00"
+    },
+    "2025-02-22": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-22T23:24:00.758090+00:00"
+    },
+    "2025-02-23": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-23T23:24:00.892304+00:00"
+    },
+    "2025-02-24": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 576,
+        "enlightened": 919,
+        "burned": 1624,
+        "last_updated": "2025-02-24T23:24:01.264371+00:00"
+    },
+    "2025-02-25": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-02-25T23:24:01.679563+00:00"
+    },
+    "2025-02-26": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-02-26T23:24:00.606214+00:00"
+    },
+    "2025-02-27": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-02-27T23:24:00.679831+00:00"
+    },
+    "2025-02-28": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-02-28T23:24:00.600221+00:00"
+    },
+    "2025-03-01": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-01T23:24:00.595938+00:00"
+    },
+    "2025-03-02": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-02T23:24:00.617453+00:00"
+    },
+    "2025-03-03": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-03T23:24:00.636541+00:00"
+    },
+    "2025-03-04": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-04T23:24:00.670618+00:00"
+    },
+    "2025-03-05": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-05T23:24:04.354945+00:00"
+    },
+    "2025-03-06": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-06T23:24:00.718455+00:00"
+    },
+    "2025-03-07": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-07T23:24:00.476645+00:00"
+    },
+    "2025-03-08": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-08T23:24:00.705922+00:00"
+    },
+    "2025-03-09": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-09T23:24:00.957075+00:00"
+    },
+    "2025-03-10": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-10T23:24:00.879308+00:00"
+    },
+    "2025-03-11": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-11T23:24:01.010432+00:00"
+    },
+    "2025-03-12": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-12T23:24:00.728891+00:00"
+    },
+    "2025-03-13": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-13T23:24:01.117495+00:00"
+    },
+    "2025-03-14": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-14T23:24:00.692285+00:00"
+    },
+    "2025-03-15": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-15T23:24:00.653349+00:00"
+    },
+    "2025-03-16": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-16T23:24:01.894593+00:00"
+    },
+    "2025-03-17": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-17T23:24:00.898861+00:00"
+    },
+    "2025-03-18": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-18T23:24:00.606843+00:00"
+    },
+    "2025-03-19": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-19T23:24:00.487865+00:00"
+    },
+    "2025-03-20": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-20T23:24:00.588995+00:00"
+    },
+    "2025-03-21": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-21T23:24:00.632651+00:00"
+    },
+    "2025-03-22": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-22T23:24:00.601173+00:00"
+    },
+    "2025-03-23": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-23T23:24:00.694378+00:00"
+    },
+    "2025-03-24": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-24T23:24:00.745886+00:00"
+    },
+    "2025-03-25": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-25T23:24:00.515074+00:00"
+    },
+    "2025-03-26": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-26T23:24:00.522286+00:00"
+    },
+    "2025-03-27": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-27T23:24:00.388446+00:00"
+    },
+    "2025-03-28": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-28T23:24:00.636715+00:00"
+    },
+    "2025-03-29": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-29T23:24:00.505744+00:00"
+    },
+    "2025-03-30": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-30T23:24:00.590094+00:00"
+    },
+    "2025-03-31": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-03-31T23:24:00.451820+00:00"
+    },
+    "2025-04-01": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-01T23:24:00.453066+00:00"
+    },
+    "2025-04-02": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-02T02:24:00.961392+00:00"
+    },
+    "2025-04-06": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-06T23:24:00.899879+00:00"
+    },
+    "2025-04-07": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-07T23:24:00.625506+00:00"
+    },
+    "2025-04-08": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-08T23:24:00.406502+00:00"
+    },
+    "2025-04-09": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-09T23:24:00.645183+00:00"
+    },
+    "2025-04-10": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-10T23:24:00.629243+00:00"
+    },
+    "2025-04-11": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-11T23:24:00.685504+00:00"
+    },
+    "2025-04-12": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-12T23:24:00.736407+00:00"
+    },
+    "2025-04-13": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-13T23:24:00.513386+00:00"
+    },
+    "2025-04-14": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-14T23:24:00.695489+00:00"
+    },
+    "2025-04-15": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-15T23:24:00.583082+00:00"
+    },
+    "2025-04-16": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-16T23:24:01.581447+00:00"
+    },
+    "2025-04-17": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-17T23:24:01.000020+00:00"
+    },
+    "2025-04-18": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-18T23:24:00.536921+00:00"
+    },
+    "2025-04-19": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-19T23:24:00.625223+00:00"
+    },
+    "2025-04-20": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-20T23:24:00.699779+00:00"
+    },
+    "2025-04-21": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-21T23:24:00.869181+00:00"
+    },
+    "2025-04-22": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-22T23:24:00.776729+00:00"
+    },
+    "2025-04-23": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-23T23:24:00.978063+00:00"
+    },
+    "2025-04-24": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-24T23:24:00.445571+00:00"
+    },
+    "2025-04-25": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-25T23:24:00.559936+00:00"
+    },
+    "2025-04-26": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-26T23:24:00.736401+00:00"
+    },
+    "2025-04-27": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-27T23:24:00.625430+00:00"
+    },
+    "2025-04-28": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-28T23:24:00.577424+00:00"
+    },
+    "2025-04-29": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-29T23:24:00.654232+00:00"
+    },
+    "2025-04-30": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-04-30T23:24:00.381774+00:00"
+    },
+    "2025-05-01": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-01T23:24:00.725500+00:00"
+    },
+    "2025-05-02": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-02T23:24:00.658138+00:00"
+    },
+    "2025-05-03": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-03T23:24:00.924931+00:00"
+    },
+    "2025-05-04": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-04T23:24:00.721481+00:00"
+    },
+    "2025-05-05": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-05T23:24:00.599036+00:00"
+    },
+    "2025-05-06": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-06T23:24:00.703797+00:00"
+    },
+    "2025-05-07": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-07T23:24:00.614883+00:00"
+    },
+    "2025-05-08": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-08T23:24:00.587774+00:00"
+    },
+    "2025-05-09": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-09T23:24:00.429970+00:00"
+    },
+    "2025-05-10": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-10T23:24:01.806344+00:00"
+    },
+    "2025-05-11": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-11T23:24:00.888495+00:00"
+    },
+    "2025-05-12": {
+        "level": 22,
+        "apprentice": 102,
+        "guru": 382,
+        "master": 574,
+        "enlightened": 921,
+        "burned": 1624,
+        "last_updated": "2025-05-12T02:24:00.797623+00:00"
+    },
+    "2025-05-31": {
+        "level": 22,
+        "apprentice": 109,
+        "guru": 391,
+        "master": 546,
+        "enlightened": 922,
+        "burned": 1635,
+        "last_updated": "2025-05-31T23:24:00.728293+00:00"
+    },
+    "2025-06-01": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-01T23:24:00.456450+00:00"
+    },
+    "2025-06-02": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-02T23:24:01.562412+00:00"
+    },
+    "2025-06-03": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-03T23:24:00.749592+00:00"
+    },
+    "2025-06-04": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-04T23:24:00.623028+00:00"
+    },
+    "2025-06-05": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-05T23:24:00.606193+00:00"
+    },
+    "2025-06-06": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-06T23:24:00.673096+00:00"
+    },
+    "2025-06-07": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-07T23:24:01.560468+00:00"
+    },
+    "2025-06-08": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-08T23:24:00.795907+00:00"
+    },
+    "2025-06-09": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-09T23:24:00.701202+00:00"
+    },
+    "2025-06-10": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-10T23:24:00.709264+00:00"
+    },
+    "2025-06-11": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-11T23:24:00.815558+00:00"
+    },
+    "2025-06-12": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-12T23:24:00.343010+00:00"
+    },
+    "2025-06-13": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-13T23:24:00.534376+00:00"
+    },
+    "2025-06-14": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-14T23:24:00.890576+00:00"
+    },
+    "2025-06-15": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-15T23:24:01.118551+00:00"
+    },
+    "2025-06-16": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-16T23:24:01.043669+00:00"
+    },
+    "2025-06-17": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-17T23:24:00.674546+00:00"
+    },
+    "2025-06-18": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-18T23:24:00.525883+00:00"
+    },
+    "2025-06-19": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-19T23:24:00.624004+00:00"
+    },
+    "2025-06-20": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-20T23:24:00.740910+00:00"
+    },
+    "2025-06-21": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-21T23:24:00.574482+00:00"
+    },
+    "2025-06-22": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-22T23:24:00.585293+00:00"
+    },
+    "2025-06-23": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-23T23:24:00.807427+00:00"
+    },
+    "2025-06-24": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-24T23:24:00.788565+00:00"
+    },
+    "2025-06-25": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-25T23:24:00.638969+00:00"
+    },
+    "2025-06-26": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-26T23:24:00.541840+00:00"
+    },
+    "2025-06-27": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-27T23:24:00.481753+00:00"
+    },
+    "2025-06-28": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-28T23:24:00.491000+00:00"
+    },
+    "2025-06-29": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-29T23:24:00.529294+00:00"
+    },
+    "2025-06-30": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-06-30T23:24:00.727849+00:00"
+    },
+    "2025-07-01": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-01T23:24:00.542540+00:00"
+    },
+    "2025-07-02": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-02T23:24:00.601802+00:00"
+    },
+    "2025-07-03": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-03T23:24:00.743482+00:00"
+    },
+    "2025-07-04": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-04T23:24:00.470631+00:00"
+    },
+    "2025-07-05": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-05T23:24:00.667100+00:00"
+    },
+    "2025-07-06": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-06T23:24:00.414092+00:00"
+    },
+    "2025-07-07": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 420,
+        "master": 541,
+        "enlightened": 864,
+        "burned": 1667,
+        "last_updated": "2025-07-07T02:24:00.687480+00:00"
+    },
+    "2025-07-22": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-22T23:24:00.523590+00:00"
+    },
+    "2025-07-23": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-23T23:24:00.569428+00:00"
+    },
+    "2025-07-24": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-24T23:24:00.313785+00:00"
+    },
+    "2025-07-25": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-25T23:24:00.459596+00:00"
+    },
+    "2025-07-26": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-26T23:24:00.429923+00:00"
+    },
+    "2025-07-27": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-27T23:24:00.228899+00:00"
+    },
+    "2025-07-28": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-28T23:24:00.510422+00:00"
+    },
+    "2025-07-29": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-29T23:24:01.003425+00:00"
+    },
+    "2025-07-30": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-30T23:24:00.546068+00:00"
+    },
+    "2025-07-31": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-07-31T23:24:00.458601+00:00"
+    },
+    "2025-08-01": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-01T23:24:00.722227+00:00"
+    },
+    "2025-08-02": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-02T23:24:00.957005+00:00"
+    },
+    "2025-08-03": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-03T23:24:00.778427+00:00"
+    },
+    "2025-08-04": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-04T23:24:00.843300+00:00"
+    },
+    "2025-08-05": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-05T23:24:00.591588+00:00"
+    },
+    "2025-08-06": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-06T23:24:00.673425+00:00"
+    },
+    "2025-08-07": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-07T23:24:00.949100+00:00"
+    },
+    "2025-08-08": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-08T23:24:00.616754+00:00"
+    },
+    "2025-08-09": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-09T23:24:00.745922+00:00"
+    },
+    "2025-08-10": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-10T23:24:00.938671+00:00"
+    },
+    "2025-08-11": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-11T23:24:00.683306+00:00"
+    },
+    "2025-08-12": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-12T23:24:00.952869+00:00"
+    },
+    "2025-08-13": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-13T23:24:00.922036+00:00"
+    },
+    "2025-08-14": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-14T23:24:00.673998+00:00"
+    },
+    "2025-08-15": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-15T23:24:00.666375+00:00"
+    },
+    "2025-08-16": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-16T23:24:00.766066+00:00"
+    },
+    "2025-08-17": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-17T23:24:00.762580+00:00"
+    },
+    "2025-08-18": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-18T23:24:00.607018+00:00"
+    },
+    "2025-08-19": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-19T23:24:00.642180+00:00"
+    },
+    "2025-08-20": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-20T23:24:01.166248+00:00"
+    },
+    "2025-08-21": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-21T23:24:01.045430+00:00"
+    },
+    "2025-08-22": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-22T23:24:00.753064+00:00"
+    },
+    "2025-08-23": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-23T23:24:00.699667+00:00"
+    },
+    "2025-08-24": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-24T23:24:00.678486+00:00"
+    },
+    "2025-08-25": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-25T23:24:00.825053+00:00"
+    },
+    "2025-08-26": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-26T23:24:00.654956+00:00"
+    },
+    "2025-08-27": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-08-27T02:24:00.874155+00:00"
+    },
+    "2025-09-23": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-09-23T23:24:01.909126+00:00"
+    },
+    "2025-09-24": {
+        "level": 22,
+        "apprentice": 111,
+        "guru": 417,
+        "master": 544,
+        "enlightened": 860,
+        "burned": 1671,
+        "last_updated": "2025-09-24T23:24:00.470363+00:00"
+    },
+    "2025-09-25": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 545,
+        "enlightened": 864,
+        "burned": 1671,
+        "last_updated": "2025-09-25T23:24:01.064030+00:00"
+    },
+    "2025-09-26": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 413,
+        "master": 545,
+        "enlightened": 862,
+        "burned": 1671,
+        "last_updated": "2025-09-26T23:24:00.582115+00:00"
+    },
+    "2025-09-27": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 413,
+        "master": 545,
+        "enlightened": 862,
+        "burned": 1671,
+        "last_updated": "2025-09-27T23:24:00.672274+00:00"
+    },
+    "2025-09-28": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 413,
+        "master": 545,
+        "enlightened": 862,
+        "burned": 1671,
+        "last_updated": "2025-09-28T23:24:00.853750+00:00"
+    },
+    "2025-09-29": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 413,
+        "master": 545,
+        "enlightened": 862,
+        "burned": 1671,
+        "last_updated": "2025-09-29T23:24:00.798805+00:00"
+    },
+    "2025-09-30": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 413,
+        "master": 545,
+        "enlightened": 862,
+        "burned": 1671,
+        "last_updated": "2025-09-30T23:24:00.598477+00:00"
+    },
+    "2025-10-01": {
+        "level": 22,
+        "apprentice": 113,
+        "guru": 413,
+        "master": 546,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-01T23:24:00.726967+00:00"
+    },
+    "2025-10-02": {
+        "level": 22,
+        "apprentice": 113,
+        "guru": 413,
+        "master": 546,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-02T23:24:00.798632+00:00"
+    },
+    "2025-10-03": {
+        "level": 22,
+        "apprentice": 113,
+        "guru": 413,
+        "master": 546,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-03T23:24:00.804716+00:00"
+    },
+    "2025-10-04": {
+        "level": 22,
+        "apprentice": 114,
+        "guru": 412,
+        "master": 546,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-04T23:24:00.790956+00:00"
+    },
+    "2025-10-05": {
+        "level": 22,
+        "apprentice": 114,
+        "guru": 412,
+        "master": 546,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-05T23:24:00.634925+00:00"
+    },
+    "2025-10-06": {
+        "level": 22,
+        "apprentice": 114,
+        "guru": 412,
+        "master": 546,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-06T23:24:00.736054+00:00"
+    },
+    "2025-10-07": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-07T23:24:00.739845+00:00"
+    },
+    "2025-10-08": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-08T23:24:00.497717+00:00"
+    },
+    "2025-10-09": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-09T23:24:00.847232+00:00"
+    },
+    "2025-10-10": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-10T23:24:00.698350+00:00"
+    },
+    "2025-10-11": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-11T23:24:00.535892+00:00"
+    },
+    "2025-10-12": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-12T23:24:00.711224+00:00"
+    },
+    "2025-10-13": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-13T23:24:00.792354+00:00"
+    },
+    "2025-10-14": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-14T23:24:00.880607+00:00"
+    },
+    "2025-10-15": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-15T23:24:00.705457+00:00"
+    },
+    "2025-10-16": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-16T23:24:00.596457+00:00"
+    },
+    "2025-10-17": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-17T23:24:00.798782+00:00"
+    },
+    "2025-10-18": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-18T23:24:00.890196+00:00"
+    },
+    "2025-10-19": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-19T23:24:00.626901+00:00"
+    },
+    "2025-10-20": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-20T23:24:00.738043+00:00"
+    },
+    "2025-10-21": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-21T23:24:00.963999+00:00"
+    },
+    "2025-10-22": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 412,
+        "master": 548,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-22T23:24:00.874460+00:00"
+    },
+    "2025-10-23": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-23T23:24:01.162204+00:00"
+    },
+    "2025-10-24": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-24T23:24:00.659808+00:00"
+    },
+    "2025-10-25": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-25T23:24:00.738201+00:00"
+    },
+    "2025-10-26": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-26T23:24:00.594709+00:00"
+    },
+    "2025-10-27": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-27T23:24:00.656621+00:00"
+    },
+    "2025-10-28": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-28T23:24:00.729054+00:00"
+    },
+    "2025-10-29": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-29T23:24:00.594523+00:00"
+    },
+    "2025-10-30": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-30T23:24:01.589541+00:00"
+    },
+    "2025-10-31": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-10-31T23:24:00.710347+00:00"
+    },
+    "2025-11-01": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-01T23:24:00.788941+00:00"
+    },
+    "2025-11-02": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-02T23:24:00.653794+00:00"
+    },
+    "2025-11-03": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-03T23:24:00.870479+00:00"
+    },
+    "2025-11-04": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-04T23:24:00.740532+00:00"
+    },
+    "2025-11-05": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-05T23:24:00.467538+00:00"
+    },
+    "2025-11-06": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-06T23:24:00.890343+00:00"
+    },
+    "2025-11-07": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-07T23:24:01.430554+00:00"
+    },
+    "2025-11-08": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-08T23:24:00.616382+00:00"
+    },
+    "2025-11-09": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-09T23:24:00.833718+00:00"
+    },
+    "2025-11-10": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-10T23:24:00.778715+00:00"
+    },
+    "2025-11-11": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-11T23:24:00.656923+00:00"
+    },
+    "2025-11-12": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-12T23:24:00.672016+00:00"
+    },
+    "2025-11-13": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-13T23:24:00.723802+00:00"
+    },
+    "2025-11-14": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-14T23:24:00.745240+00:00"
+    },
+    "2025-11-15": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-15T23:24:00.595832+00:00"
+    },
+    "2025-11-16": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-16T23:24:00.634727+00:00"
+    },
+    "2025-11-17": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-17T23:24:00.562691+00:00"
+    },
+    "2025-11-18": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-18T23:24:00.782805+00:00"
+    },
+    "2025-11-19": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-19T23:24:00.609216+00:00"
+    },
+    "2025-11-20": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-20T23:24:00.502751+00:00"
+    },
+    "2025-11-21": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-21T23:24:00.676865+00:00"
+    },
+    "2025-11-22": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-22T23:24:00.655476+00:00"
+    },
+    "2025-11-23": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-23T23:24:00.651843+00:00"
+    },
+    "2025-11-24": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-24T23:24:00.692708+00:00"
+    },
+    "2025-11-25": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-25T23:24:00.522457+00:00"
+    },
+    "2025-11-26": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-26T23:24:00.722426+00:00"
+    },
+    "2025-11-27": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-27T23:24:01.040979+00:00"
+    },
+    "2025-11-28": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2025-11-28T02:24:00.532057+00:00"
+    },
+    "2026-04-30": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-04-30T23:24:00.435421+00:00"
+    },
+    "2026-05-01": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-01T23:24:00.111398+00:00"
+    },
+    "2026-05-02": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-02T23:24:00.163492+00:00"
+    },
+    "2026-05-03": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-03T23:24:00.047901+00:00"
+    },
+    "2026-05-04": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-04T23:24:00.163890+00:00"
+    },
+    "2026-05-05": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-05T23:24:00.033604+00:00"
+    },
+    "2026-05-06": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-06T23:24:00.049565+00:00"
+    },
+    "2026-05-07": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-07T23:24:00.002704+00:00"
+    },
+    "2026-05-08": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-08T23:24:00.054891+00:00"
+    },
+    "2026-05-09": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-09T23:23:59.985755+00:00"
+    },
+    "2026-05-10": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-10T23:24:00.101525+00:00"
+    },
+    "2026-05-11": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-11T23:24:00.042816+00:00"
+    },
+    "2026-05-12": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-12T23:24:00.044925+00:00"
+    },
+    "2026-05-13": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-13T23:24:00.065051+00:00"
+    },
+    "2026-05-14": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-14T23:24:00.010924+00:00"
+    },
+    "2026-05-15": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-15T23:24:00.110817+00:00"
+    },
+    "2026-05-16": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-16T23:23:59.969357+00:00"
+    },
+    "2026-05-17": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-17T23:24:00.065590+00:00"
+    },
+    "2026-05-18": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-18T23:24:00.096295+00:00"
+    },
+    "2026-05-19": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-19T23:24:00.148480+00:00"
+    },
+    "2026-05-20": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-20T23:24:00.123082+00:00"
+    },
+    "2026-05-21": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-21T23:24:00.100996+00:00"
+    },
+    "2026-05-22": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-22T23:24:00.061702+00:00"
+    },
+    "2026-05-23": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-23T23:24:00.046639+00:00"
+    },
+    "2026-05-24": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-24T23:24:00.096215+00:00"
+    },
+    "2026-05-25": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-25T23:24:00.005915+00:00"
+    },
+    "2026-05-26": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-26T23:23:59.975000+00:00"
+    },
+    "2026-05-27": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-27T23:24:00.034190+00:00"
+    },
+    "2026-05-28": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-28T23:23:59.977989+00:00"
+    },
+    "2026-05-29": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-29T23:24:00.096561+00:00"
+    },
+    "2026-05-30": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-30T23:24:00.055272+00:00"
+    },
+    "2026-05-31": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-05-31T23:24:00.169899+00:00"
+    },
+    "2026-06-01": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-06-01T23:24:00.012339+00:00"
+    },
+    "2026-06-02": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-06-02T23:24:00.016077+00:00"
+    },
+    "2026-06-03": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-06-03T23:24:00.081555+00:00"
+    },
+    "2026-06-04": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-06-04T23:24:00.187156+00:00"
+    },
+    "2026-06-05": {
+        "level": 22,
+        "apprentice": 112,
+        "guru": 411,
+        "master": 549,
+        "enlightened": 843,
+        "burned": 1688,
+        "last_updated": "2026-06-05T02:24:00.232231+00:00"
+    }
+}
